@@ -39,6 +39,8 @@ export default function Laser() {
           who have unwanted hair on their face or body. It’s practically safe
           and gentle enough for all skin types.
         </p>
+        <img decoding="async" class="laser-img" src="https://mairawellness.com/wp-content/uploads/2025/07/laser-hair-removal-2.png" alt="laser hair removal (2)"/>
+
       </div>
 
       {/* RIGHT SIDEBAR */}

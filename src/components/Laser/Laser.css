@@ -86,4 +86,25 @@
       width: 100%;
     }
   }
+  /* Desktop */
+.laser-img {
+  width: 100%;
+  height: 280px;
+  object-fit: cover;
+  border-radius: 14px;
+}
+
+/* Mobile Responsive */
+@media (max-width: 768px) {
+  .laser-img {
+    height: 200px;   /* smaller height for mobile */
+  }
+}
+
+@media (max-width: 480px) {
+  .laser-img {
+    height: 160px;   /* even smaller for small phones */
+  }
+}
+
   
