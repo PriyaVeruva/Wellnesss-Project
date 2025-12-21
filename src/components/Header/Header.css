@@ -11,9 +11,10 @@ header {
 	margin: auto;
 	padding: 16px 20px;
 	display: flex;
-	justify-content: space-between;
+	/* justify-content: space-between; */
 	align-items: center;
 	box-shadow: 5px 5px 5px grey;
+	gap: 20vh;
 }
 .logo img {
 	width: 90px;

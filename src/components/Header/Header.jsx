@@ -13,7 +13,10 @@ const Header = () => {
 				{/* Branding */}
 				<div className="logo">
 					<Link to="/">
-						<img src="https://mairawellness.com/wp-content/uploads/2025/06/Maira_Logo-removebg-preview.png" />
+						<img
+							src="https://mairawellness.com/wp-content/uploads/2025/06/Maira_Logo-removebg-preview.png"
+							loading="lazy"
+						/>
 					</Link>
 				</div>
 

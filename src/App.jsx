@@ -1,12 +1,13 @@
 import Header from "./components/Header/Header";
 import Footer from "./components/Footer/Footer";
+import RouterComponents from "./components/RouterComponents/RouterComponents";
 const App = () => {
 	return (
-		<div>
+		<>
 			<Header />
-			<div>Hello</div>
+			<RouterComponents />
 			<Footer />
-		</div>
+		</>
 	);
 };
 
